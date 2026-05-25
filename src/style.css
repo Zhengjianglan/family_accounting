@@ -1,0 +1,20 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+body { margin: 0; background: #f4f6fb; color: #1f2937; }
+.container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; }
+input, select, textarea, button { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid #d1d5db; }
+button { cursor: pointer; background: #2563eb; color: #fff; border: none; }
+button.danger { background: #dc2626; }
+button.link { background: #0f766e; }
+.member-list { list-style: none; margin: 12px 0 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.member-list li { display: flex; gap: 6px; padding: 6px; border: 1px solid #e5e7eb; border-radius: 8px; }
+.member-list li.active { border-color: #2563eb; background: #eff6ff; }
+.summary { display: flex; gap: 16px; flex-wrap: wrap; }
+.upload { background: #059669; color: #fff; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+.upload input { display: none; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { border-bottom: 1px solid #e5e7eb; padding: 8px 6px; text-align: left; }
+.income { color: #059669; }
+.expense { color: #dc2626; }
